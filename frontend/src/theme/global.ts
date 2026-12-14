@@ -5,7 +5,7 @@ import { couleurs } from "./couleurs";
 export const globalStyles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: couleurs.background,
+    backgroundColor: couleurs.header,
     //paddingTop: 60,
     paddingHorizontal: 20,
   },
@@ -22,7 +22,7 @@ export const styleHeader = {
   headerShown: true,
   headerShadowVisible: false,
   headerStyle: {
-    backgroundColor: couleurs.background,
+    backgroundColor: couleurs.header,
   },
   headerTintColor: couleurs.texte,
   headerTitleStyle: {

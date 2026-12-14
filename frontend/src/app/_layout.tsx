@@ -7,19 +7,19 @@ function App() {
     <Stack screenOptions={styleHeader}>
       <Stack.Screen
         name="index"
-        options={{ title: "EXAMEN DE VOTRE NOM", headerShown: true }}
+        options={{ title: "EXAMEN DE MATHIS GRAND", headerShown: true }}
       />
       <Stack.Screen
         name="vendre"
-        options={{ title: "Un chat pour 2$", headerShown: true }}
+        options={{ title: "Vendre un jeux", headerShown: true }}
       />
       <Stack.Screen
         name="rechercher"
-        options={{ title: "Un chien pour 8$", headerShown: true }}
+        options={{ title: "Rechercher un jeux", headerShown: true }}
       />
       <Stack.Screen
         name="resultat"
-        options={{ title: "Dogo", headerShown: false }}
+        options={{ title: "Resultats", headerShown: true }}
       />
     </Stack>
   );

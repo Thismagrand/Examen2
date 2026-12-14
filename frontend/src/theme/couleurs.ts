@@ -1,6 +1,6 @@
 export const couleurs = {
   background: '#000000',
-  header: '#121276',
+  header: '#023E83',
   surface: '#ffffff',
   primaire: '#c82d99',
   texte: '#ffffff',
